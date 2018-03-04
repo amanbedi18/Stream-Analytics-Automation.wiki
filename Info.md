@@ -46,18 +46,22 @@ The following are the necessary arguments for the script:
 * inputEventHubName = Name of input event hub for input stream
 * inputEventHubNamespace = Input event hub namespace name
 * serviceBusNameSpace = Name of the service bus to which the event hub belongs to
+* outputStorageAccount= Name of the output storage account
+* output1Name = Name of output
+* outputTable1Name = Name of output table in the output storage account
+* outputTable1PartitionKey = Partition key of output table 1
+* outputTable1RowKey = Row key of output table 1
+* output2Name = Name of output
+* outputTable2Name = Name of output table in the output storage account
+* outputTable2PartitionKey = Partition key of output table 1
+* outputTable2RowKey = Row key of output table 1
 * outputDataLakeAccount = Name of the output Data Lake account
 * AADClientAppId = AAD application ID configured for the Data Lake Account 
 * outputDataLake1Name = Name of the output Data Lake account
 * outputDataLake1Prefix = Filepath prefix for output Data Lake account
 * outputDataLake2Name = Name of the output Data Lake account
 * outputDataLake2Prefix = Filepath prefix for output Data Lake account
-* outputDataLake3Name = Name of the output Data Lake account
-* outputDataLake3Prefix = Filepath prefix for output Data Lake account
 * transformationName = Name of Query transformation
 * userName = username of co-owner of subscription / service principal app ID
 * password = password of co-owner of subscription / service principal app Key
 * subscriptionName = Name of Azure Subscription
-
-
-
