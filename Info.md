@@ -32,6 +32,9 @@ The following are the necessary arguments for the script:
 * password = password of co-owner of subscription / service principal app Key
 * subscriptionName = Name of Azure Subscription
 
+_On executing the script a dummy SA job with an event hub source and 3 output Azure Data lake sinks & a transformation query would be generated._
+
+_**Note : This script is only an example to show event hub as input and azure data lake as output. Also, Modify the transformation query to your custom logic in the query.txt file.******_
 
 ## 2. DefalteTelemetrySa.ps1
 
@@ -65,3 +68,7 @@ The following are the necessary arguments for the script:
 * userName = username of co-owner of subscription / service principal app ID
 * password = password of co-owner of subscription / service principal app Key
 * subscriptionName = Name of Azure Subscription
+
+_On executing the script a dummy SA job with an event hub source and 2 output Azure Data lake sinks / 2 output Azure table storage sinks & a transformation query would be generated._
+
+_**Note : This script is only an example to show event hub as input and azure data lake, Azure table storage as output. Also, Modify the transformation query to your custom logic in the query.txt file.******_
